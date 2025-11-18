@@ -1,0 +1,26 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anmoljshetty/ecommerce.git"
+  },
+  "author": "Anmol",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anmoljshetty/ecommerce/issues"
+  },
+  "homepage": "https://github.com/anmoljshetty/ecommerce#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.0",
+    "nodemon": "^3.1.11"
+  }
+}
